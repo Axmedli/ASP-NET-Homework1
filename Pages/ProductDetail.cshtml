@@ -1,0 +1,22 @@
+﻿@page "{id:int}"
+@model ASP_NET_03._Razor_Pages_Product_site.Pages.ProductDetailModel
+
+
+<div class="container mt-4">
+
+    <h2>Product Details</h2>
+    @if (Model.Product != null)
+    {
+        <div class="card">
+            <div class="card-body">
+                <h5 class="card-title">@Model.Product.Name</h5>
+                <p class="card-text">@Model.Product.Description</p>
+                <p class="card-text">Price: @Model.Product.Price.ToString("C")</p>
+            </div>
+        </div>
+    }
+    else
+    {
+        <p>Product not found.</p>
+    }
+</div>

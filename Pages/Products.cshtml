@@ -1,0 +1,21 @@
+﻿@page
+@model ASP_NET_03._Razor_Pages_Product_site.Pages.ProductsModel
+
+@if (Model.Products.Any())
+{
+    <h3 class="mb-3">Products</h3>
+
+    <div class="row">
+        @foreach (var product in Model.Products)
+        {
+            <div class="col-md-3 mb-3">
+                <div class="card shadow-sm">
+                    <div class="card-body">
+                        <h5 class="card-title">@product.Name</h5>
+                        <a href="/ProductDetail/@product.Id" class="btn btn-primary btn-sm">Details</a>
+                    </div>
+                </div>
+            </div>
+        }
+    </div>
+}
